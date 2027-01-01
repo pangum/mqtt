@@ -3,7 +3,7 @@ module github.com/pangum/mqtt
 go 1.25.0
 
 require (
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/goexl/gox v1.9.2
 	github.com/goexl/mengpo v0.3.2
 	github.com/goexl/xiren v0.0.9
